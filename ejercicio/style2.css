@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 10px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    background: url("./imagenes/fondo_cabecera_plusenergy.png");
+    background-position: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+header h1 {
+    margin-left: 13%;
+}
+
+header img {
+    margin-left: 12%;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.iconos {
+    margin-left: 15%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.icono-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icono-item:hover {
+    color: orange;
+}
+
+.contenedor img {
+    height: 350px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+main {
+    font-family: "Electrolize", sans-serif;
+}
+
+main h2 {
+    color: green;
+    font-style: italic;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;   
+}
+
+.contenedor p {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: green;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 11%;
+}

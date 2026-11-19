@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows: repeat(3, 150px);
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+    text-align: center;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+.item {
+    line-height: 150px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+}
+
+.item:active {
+    visibility: hidden;
+}
+
